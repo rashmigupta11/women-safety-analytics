@@ -1,0 +1,14 @@
+# Python virtual environment
+myenv/
+
+# Model weights
+*.pt
+
+# Temporary / editor files
+tempCodeRunnerFile.py
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
